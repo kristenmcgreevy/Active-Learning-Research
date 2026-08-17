@@ -1,0 +1,46 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library FIN assigned path=/tmp/work/r_b841e173ae8e4f71b9afe3b38c6574d2/work/38f166e7-acdb-4df7-ab9c-b8b51cd52182.
+NOTE: Library DATA2 assigned path=/tmp/work/r_b841e173ae8e4f71b9afe3b38c6574d2/work/38f166e7-acdb-4df7-ab9c-b8b51cd52182.
+NOTE: DATA data2.mock_merged
+
+
+NOTE: Wrote data2.mock_merged (18 rows, 139 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA mock_active_count
+
+
+NOTE: Read 18 rows from data2.mock_merged.
+NOTE: Wrote mock_active_count (18 rows, 146 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=mock_active_count
+
+NOTE: PROC PRINT completed: 15 observations printed, 7 variables
+NOTE: PROC PRINT data=mock_active_count
+
+NOTE: PROC PRINT completed: 10 observations printed, 3 variables
+NOTE: DATA mock_active_count_2
+
+
+NOTE: Read 18 rows from mock_active_count.
+NOTE: Wrote mock_active_count_2 (18 rows, 161 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=mock_active_count_2
+
+NOTE: PROC PRINT completed: 10 observations printed, 5 variables
+NOTE: DATA fin.mock_active
+
+
+NOTE: Read 18 rows from mock_active_count_2.
+NOTE: Wrote fin.mock_active (18 rows, 167 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=fin.mock_active
+
+NOTE: PROC PRINT completed: 18 observations printed, 12 variables

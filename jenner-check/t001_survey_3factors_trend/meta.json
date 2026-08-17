@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_survey_3factors_trend",
+  "source_file": "Final_Code_Submission.sas",
+  "source_blob_sha": "40a6aeb990f3a21740529e20952ec6abea283f21",
+  "source_commit": "1c01ce3d612ba274b3ca2c6aaba54aaf597ee7aa",
+  "notes": "SURVEY CODE section unmodified: PROC MEANS descriptive stats, PROC SORT + PROC CORR KENDALL (Mann-Kendall time trend) by factor, and a scatter+loess PROC SGPLOT of Individual Utility over course year. The original reads data.Survey_3factors from an external SAS-Studio libname (/folders/myfolders/Active_Learning/Datasets) not present in the repo; replaced with a 24-row inline DATALINES sample shaped like the real extract (year, score, factor across the three survey factors and eight course terms)."
+}

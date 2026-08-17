@@ -1,0 +1,31 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA survey_3factors
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: Read 24 rows from DATALINES.
+NOTE: Wrote survey_3factors (24 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC SORT data=survey_3factors
+
+NOTE: Read 24 rows from survey_3factors.
+NOTE: Wrote work.class (24 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC CORR data=work.class
+
+NOTE: DATA survey_data2
+
+
+NOTE: Read 24 rows from survey_3factors.
+NOTE: Wrote survey_data2 (24 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Scatter Plot of Individual Utility with Time Trend line.
+NOTE: PROC SGPLOT data=survey_Data2
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
