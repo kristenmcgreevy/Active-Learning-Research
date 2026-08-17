@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_macro_active_count",
+  "source_file": "Final_Code_Submission.sas",
+  "source_blob_sha": "40a6aeb990f3a21740529e20952ec6abea283f21",
+  "source_commit": "1c01ce3d612ba274b3ca2c6aaba54aaf597ee7aa",
+  "notes": "Caller for the %Active_Count macro (INTRA-EXAM ACTIVE AND LECTURE SCORE section) — macro body unmodified, same array/retain/DIVIDE logic scoring active-learning vs. lecture-style exam questions per student. Original calls it 10 times against data2.&label1._merged, an external per-year roster libname'd from /folders/myfolders/Active_Learning/Data_ActiveLabel not present in the repo; replaced with one small mock roster (6 students x 3 exam units, act_Q*/A_#_0## columns) and one macro call with qnum=3 per exam instead of the real per-year counts (e.g. 56/60/52), exercising the exact same code path at a fraction of the size. Output libname fin redirected to a WORK-relative path instead of the original /folders/myfolders/Active_Learning/Final_Comparison_Data."
+}

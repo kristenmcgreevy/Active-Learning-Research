@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_paired_ttest_wilcoxon",
+  "source_file": "Final_Code_Submission.sas",
+  "source_blob_sha": "40a6aeb990f3a21740529e20952ec6abea283f21",
+  "source_commit": "1c01ce3d612ba274b3ca2c6aaba54aaf597ee7aa",
+  "notes": "INTRA-EXAM PAIRED TTEST ANALYSIS and INTRA-EXAM SUBTYPE ANALYSIS sections unmodified: PROC TTEST paired Active_Score*NotActive_Score by honors, PROC MEANS + PROC NPAR1WAY WILCOXON (with DSCF post hoc) across the five subtypes, and a PROC SGPLOT vbox of subtype score distribution. The two feeder datasets (Fin.All_Years_Active_DEIDENT, Fin.All_Years_Subtype_DEIDENT) are built earlier in the original script from years of merged exam data; replaced here with small inline DATALINES samples shaped like the originals' final output (paired active/lecture scores by honors group; subtype_percent by subtype code)."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_macro_active_subtype",
+  "source_file": "Final_Code_Submission.sas",
+  "source_blob_sha": "40a6aeb990f3a21740529e20952ec6abea283f21",
+  "source_commit": "1c01ce3d612ba274b3ca2c6aaba54aaf597ee7aa",
+  "notes": "Caller for the %Active_Subtype macro (INTRA-EXAM SUBTYPE SCORE section) — macro body unmodified, same retain/array/DIVIDE logic across the five active-learning subtype codes (C/O/A/R/E). Original calls it 10 times against data2.&label1._merged, an external per-year roster libname'd from /folders/myfolders/Active_Learning/Data_ActiveLabel not present in the repo; replaced with one small mock roster (6 students x 3 exam units, sub_Q*/A_#_0## columns covering all five subtypes) and one macro call with qnum=5 per exam instead of the real per-year counts. Output libname fin redirected to a WORK-relative path instead of the original /folders/myfolders/Active_Learning/Final_Comparison_Data."
+}

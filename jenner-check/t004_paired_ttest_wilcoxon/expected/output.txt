@@ -1,0 +1,95 @@
+
+------------------------------------------------------ honors=0 ------------------------------------------------------
+                             The TTEST Procedure                              
+              Paired Difference:  Active_Score - NotActive_Score              
+
+       N      Mean   Std Dev   Std Err   Minimum   Maximum   t Value  Pr > |t|
+--------  --------  --------  --------  --------  --------  --------  --------
+       8    0.0638    0.0106    0.0038    0.0500    0.0800     17.00    <.0001
+
+      DF   t Value  Pr > |t|
+--------  --------  --------
+       7     17.00    <.0001
+
+
+------------------------------------------------------ honors=1 ------------------------------------------------------
+                             The TTEST Procedure                              
+              Paired Difference:  Active_Score - NotActive_Score              
+
+       N      Mean   Std Dev   Std Err   Minimum   Maximum   t Value  Pr > |t|
+--------  --------  --------  --------  --------  --------  --------  --------
+       6    0.0450    0.0055    0.0022    0.0400    0.0500     20.12    <.0001
+
+      DF   t Value  Pr > |t|
+--------  --------  --------
+       5     20.12    <.0001
+
+                                                  The MEANS Procedure
+
+                                          Analysis Variable : subtype_percent
+
+                              N
+        subtype             Obs              N        Minimum         Median           Mean        Maximum
+        --------------------------------------------------------------------------------------------------
+        A                     5              5      0.6800000      0.7200000      0.7240000      0.7700000
+        C                     5              5      0.8800000      0.9200000      0.9160000      0.9500000
+        E                     5              5      0.4800000      0.5300000      0.5260000      0.5700000
+        O                     5              5      0.7800000      0.8300000      0.8240000      0.8600000
+        R                     5              5      0.5800000      0.6300000      0.6260000      0.6700000
+        --------------------------------------------------------------------------------------------------
+
+                              The NPAR1WAY Procedure                              
+             Wilcoxon Scores (Rank Sums) for Variable subtype_percent             
+
+subtype          N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+--------  --------  -------------  -----------------  ----------------  ----------
+A                5        65.0000            65.0000           14.7200     13.0000
+C                5       115.0000            65.0000           14.7200     23.0000
+E                5        15.0000            65.0000           14.7200      3.0000
+O                5        90.0000            65.0000           14.7200     18.0000
+R                5        40.0000            65.0000           14.7200      8.0000
+
+   Kruskal-Wallis Test   
+
+Statistic           Value
+---------------  --------
+Chi-Square        23.0769
+DF                      4
+Pr > Chi-Square    0.0001
+P Value            0.0001
+
+                              The NPAR1WAY Procedure                              
+             Wilcoxon Scores (Rank Sums) for Variable subtype_percent             
+
+subtype          N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+--------  --------  -------------  -----------------  ----------------  ----------
+A                5        65.0000            65.0000           14.7200     13.0000
+C                5       115.0000            65.0000           14.7200     23.0000
+E                5        15.0000            65.0000           14.7200      3.0000
+O                5        90.0000            65.0000           14.7200     18.0000
+R                5        40.0000            65.0000           14.7200      8.0000
+
+   Kruskal-Wallis Test   
+
+Statistic           Value
+---------------  --------
+Chi-Square        23.0769
+DF                      4
+Pr > Chi-Square    0.0001
+P Value            0.0001
+
+Dwass, Steel, Critchlow-Fligner Multiple Comparisons
+
+Comparison  DSCF Value  Pr > DSCF
+----------  ----------  ---------
+A - C           3.6927     0.0683
+A - E           3.6927     0.0683
+A - O           3.6927     0.0683
+A - R           3.6927     0.0683
+C - E           3.6927     0.0683
+C - O           3.6927     0.0683
+C - R           3.6927     0.0683
+E - O           3.6927     0.0683
+E - R           3.6927     0.0683
+O - R           3.6927     0.0683
+
